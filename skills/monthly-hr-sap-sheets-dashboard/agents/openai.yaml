@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monthly HR Ledger Automation"
+  short_description: "SAP HR workbook to Sheets ledger and dashboard"
+  default_prompt: "Use $monthly-hr-sap-sheets-dashboard to import a SAP HR workbook into the monthly HR reporting ledger."
